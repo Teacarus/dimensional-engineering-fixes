@@ -2,7 +2,7 @@
 
 Source repository for the Factorio 2.1 mod [Dimensional Engineering Fixes](https://mods.factorio.com/mod/dimensional-engineering-fixes) by [Teacarus](https://github.com/Teacarus).
 
-The mod supports Dimensional Engineering (formerly 5Dim) and its legacy 5Dim mods.
+The mod targets Dimensional Engineering (formerly 5Dim).
 
 ## Fixes
 

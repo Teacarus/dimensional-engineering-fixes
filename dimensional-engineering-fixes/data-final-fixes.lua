@@ -3,8 +3,8 @@
 --   1. Alien Biomes water-cane autoplace
 --   2. Dimensional Engineering roboport recharge threshold
 -- The mod declares optional dependencies on Dimensional Engineering Core,
--- Logistics and Yeters, plus their legacy 5Dim counterparts and alien-biomes,
--- so its data-final-fixes runs after those mods whenever they are installed.
+-- Logistics and Yeters and alien-biomes, so its data-final-fixes runs after
+-- those mods whenever they are installed.
 
 -- ===========================================================================
 -- 1. Alien Biomes water-cane autoplace
@@ -20,15 +20,13 @@
 -- stingfrond, boompuff and sunnycomb -- but not "water-cane", so this vanilla
 -- Space Age tree loses its autoplace and silently stops generating on Gleba.
 --
--- Dimensional Engineering Yeters (formerly 5dim_yeters) builds the map
--- generation settings of planet "yeters" from the Gleba name lists
--- (prototypes/yeters-map-gen.lua, glebaCollectableTreeNames), which do
--- include water-cane, and marks that autoplace group with
--- treat_missing_as_default = false. 5Dim Yeters then failed to load when the
--- name lost its specification; Dimensional Engineering Yeters 2.1.2 instead
--- drops missing entries in its data-final-fixes. Depending on load order that
--- either removes the Yeters setting before this block runs or keeps it after
--- the autoplace is restored.
+-- Dimensional Engineering Yeters builds the map generation settings of planet
+-- "yeters" from the Gleba name lists (prototypes/yeters-map-gen.lua,
+-- glebaCollectableTreeNames), which include water-cane, and marks that
+-- autoplace group with treat_missing_as_default = false. Dimensional
+-- Engineering Yeters 2.1.2+ drops missing entries in its data-final-fixes.
+-- Depending on load order that either removes the Yeters setting before this
+-- block runs or keeps it after the autoplace is restored.
 --
 -- This block puts the vanilla specification back. The values below are copied
 -- verbatim from data/space-age/prototypes/entity/plants.lua, so Gleba
@@ -69,8 +67,7 @@ end
 -- ===========================================================================
 -- 2. Dimensional Engineering roboport recharge threshold
 -- ===========================================================================
--- Dimensional Engineering Core
--- (lib/logistic/generation-roboport.lua, formerly 5dim_core) clamps
+-- Dimensional Engineering Core (lib/logistic/generation-roboport.lua) clamps
 -- recharge_minimum against energy_usage:
 --
 --     if rechargeMinimum < inputs.energyUsage then
@@ -85,8 +82,8 @@ end
 -- never reach the threshold and stays stuck in that status forever.
 --
 -- Restore the intended 40% recharge threshold (40 MJ of the vanilla 100 MJ
--- buffer) on every Dimensional Engineering (and legacy 5Dim) roboport whose
--- threshold is at or above its buffer.
+-- buffer) on every Dimensional Engineering roboport whose threshold is at or
+-- above its buffer.
 
 do
     local function parse_energy_joules(value)
@@ -110,7 +107,7 @@ do
     local fixed, names = 0, {}
 
     for name, roboport in pairs(data.raw.roboport or {}) do
-        if name:match("^dimensional%-engineering%-roboport%-") or name:match("^5d%-roboport%-") then
+        if name:match("^dimensional%-engineering%-roboport%-") then
             local energy_source = roboport.energy_source
             local buffer = parse_energy_joules(energy_source and energy_source.buffer_capacity)
             local threshold = parse_energy_joules(roboport.recharge_minimum)

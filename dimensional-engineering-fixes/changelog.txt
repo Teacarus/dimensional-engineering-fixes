@@ -1,4 +1,11 @@
 ---------------------------------------------------------------------------------------------------
+Version: 2.0.3
+Date: 2026-12-28
+  Changes:
+    - Dropped legacy 5Dim support. The mod now targets Dimensional Engineering
+      only: removed the optional 5dim_* dependencies and the roboport fix no
+      longer matches legacy 5d-roboport-* prototypes.
+---------------------------------------------------------------------------------------------------
 Version: 2.0.2
 Date: 2026-12-28
   Changes:
