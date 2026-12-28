@@ -1,6 +1,6 @@
 {
   "name": "dimensional-engineering-fixes",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "title": "Dimensional Engineering Fixes",
   "author": "Teacarus",
   "factorio_version": "2.1",
@@ -9,15 +9,11 @@
     "? space-age",
     "? dimensional-engineering-core >= 2.1.10",
     "? dimensional-engineering-logistics >= 2.1.0",
-    "? dimensional-engineering-enemies >= 2.1.2",
-    "? dimensional-engineering-resources >= 2.1.4",
     "? dimensional-engineering-yeters >= 2.1.2",
     "? 5dim_core >= 2.1.0",
     "? 5dim_logistic >= 2.1.0",
-    "? 5dim_space_age >= 2.1.1",
-    "? 5dim_enemies >= 2.1.0",
     "? 5dim_yeters >= 2.1.4",
     "? alien-biomes >= 0.8.0"
   ],
-  "description": "A bundle of three compatibility fixes for Factorio 2.1, for Dimensional Engineering (formerly 5Dim) and its legacy 5Dim mods:\n\n1. Main menu: removes obsolete map_settings.steering lines and updates removed LuaEntity.fluidbox and furnace inventory APIs in Dimensional Engineering and 5Dim menu simulations, fixing the background errors.\n2. Alien Biomes + Dimensional Engineering Yeters (and 5Dim Yeters): restores water-cane's autoplace specification and its Yeters map generation setting.\n3. Roboports: restores the recharge threshold so affected tier 5+ roboports recover after a power outage instead of staying stuck in recharging status.\n\nEach fix only acts when the affected mods are installed and silently does nothing otherwise."
+  "description": "A bundle of two Factorio 2.1 compatibility fixes for Dimensional Engineering (formerly 5Dim) and its legacy 5Dim mods:\n\n1. Alien Biomes + Dimensional Engineering Yeters (and 5Dim Yeters): restores water-cane's autoplace specification and its Yeters map generation setting.\n2. Roboports: restores the recharge threshold so affected tier 5+ roboports recover after a power outage instead of staying stuck in recharging status.\n\nEach fix only acts when the affected mods are installed and silently does nothing otherwise."
 }

@@ -1,4 +1,14 @@
 ---------------------------------------------------------------------------------------------------
+Version: 2.0.2
+Date: 2026-12-28
+  Changes:
+    - Removed the main-menu simulation patch. Dimensional Engineering Enemies
+      2.1.4 and Resources 2.1.6 fixed their menu scenes themselves, so the
+      patch no longer found any obsolete API calls. The mod now contains two
+      fixes: Alien Biomes water-cane and roboport recharge thresholds.
+    - Removed optional dependencies that were only needed by the removed menu
+      patch.
+---------------------------------------------------------------------------------------------------
 Version: 2.0.1
 Date: 2026-12-24
   Changes:

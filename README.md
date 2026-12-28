@@ -6,7 +6,6 @@ The mod supports Dimensional Engineering (formerly 5Dim) and its legacy 5Dim mod
 
 ## Fixes
 
-- **Main-menu simulations** — removes obsolete `map_settings.steering` lines and updates removed `LuaEntity.fluidbox` and furnace inventory APIs.
 - **Alien Biomes water-cane** — restores the autoplace specification and the Yeters map generation setting.
 - **Roboports** — restores the recharge threshold on affected tiers so roboports recover after a power outage.
 
@@ -35,6 +34,6 @@ Select-String -Path factorio-current.log -Pattern "Error|Script @__"
 4. Upload the zip to the [Factorio Mod Portal](https://mods.factorio.com/mod/dimensional-engineering-fixes/manage).
 
 ```powershell
-git tag v2.0.0
-git push origin v2.0.0
+git tag v2.0.2
+git push origin v2.0.2
 ```
